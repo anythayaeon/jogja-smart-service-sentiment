@@ -14,10 +14,7 @@ Ribuan ulasan sulit dibaca satu per satu. Proyek ini menyaring ulasan negatif se
 ## Temuan Utama
 1. Sebaran bintang berbentuk "U": 271 ulasan bintang 1 dan 808 ulasan bintang 5.
 2. Dari 350 ulasan negatif, kata "daftar" muncul di 68 ulasan (±19%) dan "login" di 40 (±11%). Prioritas perbaikan: **pendaftaran akun dan login**.
-3. Kata penanda keluhan teratas: bisa 2.13, malah 1.92, sering 1.88, tidak 1.81, di 1.8, daftar 1.77, mau 1.75, gak 1.71
-
-Kombinasi kata negasi dan kata teknis ini menunjukkan keluhan paling banyak terkait gagal daftar dan login.
-
+3. Kata penanda keluhan teratas adalah "bisa", "malah", "sering", "tidak", "daftar", dan "gak". Kombinasi kata negasi dan kata teknis ini menunjukkan keluhan paling banyak terkait gagal daftar dan login.
 
 ## Model dan Hasil
 TF-IDF + Logistic Regression (`class_weight="balanced"`).
