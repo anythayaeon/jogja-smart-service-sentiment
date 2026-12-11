@@ -14,7 +14,10 @@ Ribuan ulasan sulit dibaca satu per satu. Proyek ini menyaring ulasan negatif se
 ## Temuan Utama
 1. Sebaran bintang berbentuk "U": 271 ulasan bintang 1 dan 808 ulasan bintang 5.
 2. Dari 350 ulasan negatif, kata "daftar" muncul di 68 ulasan (±19%) dan "login" di 40 (±11%). Prioritas perbaikan: **pendaftaran akun dan login**.
-3. Kata penanda keluhan teratas: [isi dengan kata dari hasilmu].
+3. Kata penanda keluhan teratas: bisa 2.13, malah 1.92, sering 1.88, tidak 1.81, di 1.8, daftar 1.77, mau 1.75, gak 1.71
+
+Kombinasi kata negasi dan kata teknis ini menunjukkan keluhan paling banyak terkait gagal daftar dan login.
+
 
 ## Model dan Hasil
 TF-IDF + Logistic Regression (`class_weight="balanced"`).
@@ -28,7 +31,7 @@ TF-IDF + Logistic Regression (`class_weight="balanced"`).
 Recall diprioritaskan karena keluhan warga yang terlewat lebih merugikan daripada salah tandai. Accuracy (0,86) tidak dijadikan patokan: model yang selalu menjawab "bukan keluhan" sudah mendapat 72%.
 
 ## Keterbatasan
-Model berbasis kata belum memahami konteks kalimat. [tambahkan 1 kalimat dari pengamatanmu sendiri]
+Model berbasis kata belum memahami konteks kalimat. Kalimat positif yang memuat kata "login" (mis. "gampang login") mendapat peluang keluhan 0,45, jadi model masih bisa ragu karena hanya membaca kata, bukan makna kalimat.
 
 ## Struktur Proyek
 - `notebooks/01_scrape.ipynb`: mengambil data
